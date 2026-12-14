@@ -10,8 +10,14 @@
 <body class="login-page">
 
     <header>
-       <div class="logo">
-            <h2>EVO <span>Auto Dekor</span></h2>
+        <div class="logo">
+            <a href="index.html" class="evo-logo-box">
+                <span class="evo-main">EVO</span>
+                <div class="evo-sub-row">
+                    <span class="evo-stripes">////</span>
+                    <span class="evo-badge">AUTO DEKOR</span>
+                </div>
+            </a>
         </div>
          <nav>
             <ul>
@@ -28,16 +34,25 @@
         <section class="login-form">
             <h2>Kyçu në llogarinë tënde</h2>
 
-            <form>
+            <form id="login-form" novalidate>
                 <label for="email">Email:</label>
                 <input type="email" id="email" placeholder="Shkruaj email-in" required>
 
                 <label for="password">Fjalëkalimi:</label>
-                <input type="password" id="password" placeholder="Shkruaj fjalëkalimin" required>
+
+                 <div class="password-field">
+
+                <input type="password" id="password"
+               placeholder="Shkruaj fjalëkalimin" required>
+
+               <button type="button" id="togglePassword"
+               class="show-password">Shfaq</button>
+
+</div>
 
                 <button type="submit">Kyçu</button>
             </form>
-
+            <p id="loginMessage"></p>
             <p>Nuk ke llogari? <a href="Regjistrohu.html">Regjistrohu këtu</a>
             </p>
         </section>
@@ -46,6 +61,6 @@
     <footer>
         <p>&copy; 2026 EVO Auto Dekor. Të gjitha të drejtat e rezervuara.</p>
     </footer>
-
+<script src="script.js"></script>
 </body>
 </html>
