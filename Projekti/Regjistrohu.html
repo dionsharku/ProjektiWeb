@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Regjistrohu - EVO Auto Dekor</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+     <header>
+       <div class="logo">
+            <h2>EVO <span>Auto Dekor</span></h2>
+        </div>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="Produktet.html">Produktet</a></li>
+                <li><a href="Rreth_nesh.html">Rreth nesh</a></li>
+                <li><a href="Login.html">Login</a></li>
+                <li><a href="Regjistrohu.html">Regjistrohu</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="form-container">
+    <form class="auth-form" id="register-form">
+        <h1>Krijo Llogari</h1>
+        <p>Behu pjese e Evo AutoDecor!</p>
+
+        <label>Emri dhe Mbiemri</label>
+        <input type="text" id="fullname"
+               placeholder="Emri dhe Mbiemri" required>
+
+        <label>Email Address</label>
+        <input type="email" id="register-email"
+               placeholder="Email i juaj" required>
+
+        <label>Numri i telefonit</label>
+        <input type="tel" id="phone"
+               placeholder="+383 44 000 000" required>
+
+        <label>Gjinia</label>
+        <select id="gjinia" required>
+            <option value="">Zgjedh gjinin</option>
+            <option>Mashkull</option>
+            <option>Femer</option>
+            <option>Tjeter</option>
+        </select>
+
+        <label>Password</label>
+        <div class="password-field">
+            <input type="password" id="register-password"
+                   minlength="6" placeholder="Krijo password" required>
+            <button type="button" class="show-password"
+                    data-target="register-password">Show</button>
+        </div>
+
+        <label>Konfirmo Passwordin</label>
+        <input type="password" id="confirm-password"
+               placeholder="Konfirmo Passwordin" required>
+
+        <label class="checkbox-label">
+            <input type="checkbox" required>
+            I agree to the Terms and Conditions
+        </label>
+
+        <button type="submit" class="btn full-btn">
+            Create Account
+        </button>
+
+        <p>Kam nje account?
+            <a href="login.html">Login</a>
+        </p>
+    </form>
+</main>
+
+<footer>
+        <p>&copy; 2026 EVO Auto Dekor. Të gjitha të drejtat e rezervuara.</p>
+    
+</footer>
+    
+</body>
+</html>
